@@ -1,6 +1,6 @@
 _** Note: GCSearch is only allowed for (`.json` format)_
 
-[查看使用指南](中文)
+[跳轉到「中文」標題](LINE-Export-Guide#中文)
 
 
 
