@@ -2,7 +2,7 @@ _** Note: GCSearch is only allowed for (`.json` format)_
 
 [English Instruction (英文)](LINE-Export-Guide#English-Instruction)
 
-[中文指南 (Chinese)](LINE-Export-Guide#中文)
+[中文指南 (Chinese)](LINE-Export-Guide#中文指南)
 
 ## English Instruction 
 
