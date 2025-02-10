@@ -1,8 +1,8 @@
 _** Note: GCSearch is only allowed for (`.json` format)_
 
-[English Instruction (英文)](LINE-Export-Guide#中文)
+[English Instruction (英文)](LINE-Export-Guide#English-Instruction)
 
-[中文指南 (Chinese)](LINE-Export-Guide#English-Instruction)
+[中文指南 (Chinese)](LINE-Export-Guide#中文)
 
 ## English Instruction 
 
@@ -10,6 +10,8 @@ _** Note: GCSearch is only allowed for (`.json` format)_
 
 To save chat history as a plain text file (`.txt` format), please refer to the following instructions.
 
+Open the [LINE](https://www.line.me/en/) APP
+ 
 Steps to Follow:
 1. Tap the “``≡``” icon at the top of the chat screen .
 
@@ -30,6 +32,8 @@ The chat history will be saved in plain text file format (`.txt`).
 
 ### Desktop version:
 
+Open the [LINE](https://www.line.me/en/) Desktop
+
 Steps to Follow:
 1. Tap the “``⋮``” icon at the top of the chat screen .
 
@@ -48,6 +52,8 @@ The chat history will be saved in plain text file format (`.txt`).
 將聊天室內的聊天內容紀錄儲存為純文字檔（`.txt`）的方法，請參考以下說明：
 
 ### 手機版本
+
+打開[LINE](https://www.line.me/tw/)應用程式
 
 操作步驟:
 
@@ -69,6 +75,8 @@ The chat history will be saved in plain text file format (`.txt`).
 
 
 ### 電腦版
+
+打開[LINE](https://www.line.me/tw/)電腦版
 
 1. 點選聊天室畫面上方的「`⋮`」
 
