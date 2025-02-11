@@ -87,8 +87,7 @@ Ensure that you are logged into WeChat before starting.
 ## 3. Click "Get Information"
 1. Open **MemoTrace** and click **"Get Information"**.
 
-   ![image](https://github.com/user-attachments/assets/07658536-c589-4c88-89e6-094ad75af33f)
-
+![be62480d26aa60295a49438580f7508](https://github.com/user-attachments/assets/d7d17a57-c1b5-4f0a-9d88-1f88e811bd88)
 2. If retrieval fails, try:
    - Restarting WeChat and retrying.
    - Ensuring the WeChat database path is correct.
@@ -98,20 +97,18 @@ Ensure that you are logged into WeChat before starting.
 ## 4. Set the WeChat Path
 1. Navigate to `WeChat > Settings > File Management`.
 
-   ![image](https://github.com/user-attachments/assets/d71414b2-877a-418a-8936-bcad802d0f15)
+![f9087f3185be6d2890a459cdbae6af3](https://github.com/user-attachments/assets/c73fee84-f699-4330-a8fd-f1b8704083f4)
 
 2. Select the `wxid_xxx` folder and ensure it matches the `wxid` displayed in **MemoTrace**.
 
-   ![image](https://github.com/user-attachments/assets/0e201481-2e1d-48d9-845e-83e36f1005f9)
-
+![f0f9794daa349d5d3066b08b38e5ccd](https://github.com/user-attachments/assets/86d34ef4-f9f2-4f82-b496-a5d20a734cef)
 ---
 
 ## 5. Parse Data / Incremental Parsing
 - **Parse Data:** If **MemoTrace** does not have data for this WeChat account (e.g., first-time parsing, deleted account, or manually deleted database), select **Parse Data**. A confirmation popup will appear after success; click **"OK"**.
 - **Incremental Parsing:** If **MemoTrace** already has data for this WeChat account and you are logged in to the same account, select **Incremental Parsing** to update the database with the latest messages. A confirmation popup will appear after success; click **"OK"**.
 
-   ![image](https://github.com/user-attachments/assets/1eb5c3dc-feee-4349-a3f3-ccda6e14f96d)
-
+![914519708b63faaf94fdf38fc33f78c](https://github.com/user-attachments/assets/2fae29e6-697e-4766-8f97-50ae300b62e0)
 ---
 
 ## 6. Export Chat History
@@ -121,16 +118,15 @@ Ensure that you are logged into WeChat before starting.
 4. Click **Start Export**.
 5. The exported file will be in **CSV format**, including texts, images, videos, or other selected content.
 
-   ![image](https://github.com/user-attachments/assets/9921b740-a19d-49a8-bc61-4ea5aaa93b46)
+![9eb625239bbb5839506e64bfed93dc6](https://github.com/user-attachments/assets/6b4c477e-5078-4bf3-a01a-7fdffc274156)
 
 6. A message will confirm the export success.
 
-   ![image](https://github.com/user-attachments/assets/34e1e7d5-8467-4236-905a-1548442c40eb)
+![d9f8eb786d9b4fc6e02beee8d3b31f3](https://github.com/user-attachments/assets/baadbf0f-7309-404a-bebd-c58ff882f33d)
 
 7. The exported file will be stored in the selected path.
 
-   ![image](https://github.com/user-attachments/assets/ba4d5dd7-dec6-403d-9269-32c6cf7ca3ec)
-
+![7f26fe29d66b4a9d82435c3c5fcb69e](https://github.com/user-attachments/assets/79d76a0e-240a-4fa4-8ce1-826409f1ed14)
 ---
 
 
